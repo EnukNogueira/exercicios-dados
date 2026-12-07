@@ -1,34 +1,22 @@
-# Exercícios de Análise de Dados — Preços de Combustíveis no Brasil
+# Exercícios com Pandas: preços de combustíveis no Brasil
 
-Exercícios práticos de análise de dados utilizando Python, Pandas e NumPy a partir de uma série histórica de preços de combustíveis no Brasil entre 2000 e 2021.
+Usei dois CSVs de preços de combustíveis para praticar análise de séries históricas. Em vez de começar com os dados já prontos, juntei os arquivos, tratei as datas e filtrei a gasolina comum antes de fazer as comparações.
 
-O projeto foi desenvolvido para praticar manipulação, tratamento, cruzamento e análise de dados, além do trabalho com séries temporais.
+## O que tem no notebook
 
----
+- Preço médio de revenda por mês, com recortes como São Paulo em maio de 2014.
+- Estados e meses com registros acima de R$ 5,00.
+- Variação percentual anual do preço médio no Rio de Janeiro e comparação dessa variação entre estados em 2021.
 
-## Sobre o projeto
+As médias são calculadas sobre os registros disponíveis na base. No último exercício, comparei a variação anual por estado; a comparação entre o maior e o menor preço de cada período ficou como continuação.
 
-Este repositório reúne exercícios realizados a partir de dados reais do mercado brasileiro de combustíveis.
+## Como abrir
 
-O objetivo principal foi praticar operações comuns em análise de dados utilizando Pandas e NumPy, trabalhando desde a união e organização dos arquivos até a extração de informações por período, estado e região.
+O [notebook](exercicios-pandas.ipynb) usa Python 3 e Pandas. Mantenha os dois CSVs na mesma pasta do notebook e execute as células na ordem.
 
-Durante os exercícios foram explorados filtros, agrupamentos, séries temporais, cálculos de variação e operações entre diferentes conjuntos de dados.
+```bash
+python -m pip install pandas notebook
+jupyter notebook exercicios-pandas.ipynb
+```
 
----
-
-## Tecnologias utilizadas
-
-- **Python 3**
-- **Pandas** — tratamento, manipulação, agrupamento e análise dos dados
-- **NumPy** — operações numéricas e vetorização
-- **Jupyter Notebook** — desenvolvimento e documentação dos exercícios
-
----
-
-## Estrutura do repositório
-
-```text
-exercicios-dados/
-├── exercicios-pandas.ipynb     # Notebook com os exercícios
-├── gasolina_2000+.csv          # Dados históricos de 2000 a 2009
-└── gasolina_2010+.csv          # Dados históricos de 2010 a 2021
+Fonte: [Gas Prices in Brazil, no Kaggle](https://www.kaggle.com/datasets/matheusfreitag/gas-prices-in-brazil).
